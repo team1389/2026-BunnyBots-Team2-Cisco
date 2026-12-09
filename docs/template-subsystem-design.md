@@ -1,48 +1,44 @@
 # Subsystem Name
 
-Diagram or picture 
+IntakeSubsystem
 
 ## Hardware
 
-- Actuators: 
-- Encoders: 
-- Sensors: 
-- CAN IDs: 
+- Actuators: Kraken X44 motor (only one used)
+- Encoders: No encoders
+- Sensors: No sensors
+- CAN IDs: 10
 
 ## Capabilities
 
-- Description of first capability of the subsystem
-- Description of second capability of the subsystem
+- When given a positive input voltage, the system will intake an object
+- When given a negative input voltage, the system will outtake an object
 
 ## Key Parameters
 
-- parameter-name: parameter-value  parameter-unit
-- PID Constants: kP=0.x, kI=0.y, kD=0.z
+- intakeTargetVoltage - voltage applied to the motor to make the intake roller spin
 
 ## Code files
 
-- Subsystem: src/main/java/frc/subsystems/SubsystemName.java
-- Commands: src/main/java/frc/command/CommandName.java
+- Subsystem: src/main/java/frc/robot/subsystems/IntakeSubsystem.java
+- Commands: src/main/java/frc/robot/commands/IntakeCmd.java
 
 ## Vendor Dependencies
 
-- DependencyName: Dependency Description
+- Phoenix6 for Kraken motor
 
 ## Test
 
-- How to test the subsystem
+- test in simulation with Xbox controller, test intaking and outtaking on actual robot
 
 ## Common Issues
 
-- Check that this part-name is working correctly
-- Calibrate this other-part-name
+- none known
 
 ## Notes 
 
 
 ## References
 
-- CAD design
-- Documentation
-- Tutorials
-- videos
+- [CAD design](https://cad.onshape.com/documents/964cb2d3ac4d75b017fae383/w/6d6bc75437c1fa975d695954/e/32d74c8bb8e7bfb5e28f8251?renderMode=0&uiState=6b19e74b0874f5a8fd035d75)
+- Documentation: WPILib template java command robot
